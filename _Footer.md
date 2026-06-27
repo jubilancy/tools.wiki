@@ -1,0 +1,1 @@
+# [back 2 top](https://github.com/jubilancy/tools/wiki/_new?wiki%5Bname%5D=_Footer#:~:text=Actions-,Wiki,-Security%20and%20quality)
