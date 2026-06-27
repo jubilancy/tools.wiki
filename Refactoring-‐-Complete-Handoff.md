@@ -374,3 +374,101 @@ Good luck with your refactored tools!
 **Status**: ✅ Complete and ready for deployment
 **Support**: See DOCUMENTATION.md for comprehensive answers
 
+---
+---
+---
+
+# <REFACTORING_REPORT.txt>
+REFACTORING REPORT
+============================================================
+
+Date: Auto-generated
+Tools processed: 32/32
+
+WHAT WAS DONE:
+  1. Standardized DOCTYPE to <!DOCTYPE html>
+  2. Ensured global.css link in all files
+  3. Removed redundant inline styles
+  4. Preserved all HTML structure, IDs, and event handlers
+  5. Normalized indentation to 2 spaces
+  6. Kept tool-specific styles where necessary
+
+TOOLS REFACTORED:
+  ✓ Bulk-Hyperlink-Generator.html
+  ✓ Feed Finder.html
+  ✓ OPML-Converter.html
+  ✓ Strip HTML & Formatting.html
+  ✓ batch-isbn-finder.html
+  ✓ book-list-cleaner.html
+  ✓ bulk-rss-finder.html
+  ✓ bulk-url.html
+  ✓ changelog.html
+  ✓ clean-text.html
+  ✓ code-cleaner.html
+  ✓ code-editor.html
+  ✓ credits.html
+  ✓ csv-to-json.html
+  ✓ demo/Convert URL to MarkDown.html
+  ✓ demo/claude-markdown-it.html
+  ✓ demo/jinja-markdown-it.html
+  ✓ demo/markdown-it.html
+  ✓ extra.html
+  ✓ guestbook-idea.html
+  ✓ guestbook-idea2.html
+  ✓ hex-visualizer.html
+  ✓ index.html
+  ✓ link-splitter.html
+  ✓ paste-markdown.html
+  ✓ rss-reader.html
+  ✓ rss-to-markdown.html
+  ✓ test.html
+  ✓ toc-generator.html
+  ✓ turndown.html
+  ✓ url-cleaner.html
+  ✓ widget-generator.html
+
+</REFACTORING_REPORT.txt>
+
+# <REFACTORING_SUMMARY.txt>
+TOOLS REFACTORING SUMMARY
+==================================================
+
+Total tools refactored: 32
+
+All tools:
+  - Bulk-Hyperlink-Generator.html
+  - Feed Finder.html
+  - OPML-Converter.html
+  - Strip HTML & Formatting.html
+  - batch-isbn-finder.html
+  - book-list-cleaner.html
+  - bulk-rss-finder.html
+  - bulk-url.html
+  - changelog.html
+  - clean-text.html
+  - code-cleaner.html
+  - code-editor.html
+  - credits.html
+  - csv-to-json.html
+  - demo/Convert URL to MarkDown.html
+  - demo/claude-markdown-it.html
+  - demo/jinja-markdown-it.html
+  - demo/markdown-it.html
+  - extra.html
+  - guestbook-idea.html
+  - guestbook-idea2.html
+  - hex-visualizer.html
+  - index.html
+  - link-splitter.html
+  - paste-markdown.html
+  - rss-reader.html
+  - rss-to-markdown.html
+  - test.html
+  - toc-generator.html
+  - turndown.html
+  - url-cleaner.html
+  - widget-generator.html
+
+</REFACTORING_SUMMARY.txt>
+
+
